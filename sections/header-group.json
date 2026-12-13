@@ -17,21 +17,21 @@
         "m1": {
           "type": "message",
           "settings": {
-            "text": "🚚 Livraison offerte sur les packs 3 et 6 · FR · BE · CH",
-            "url": "/products/zonea-repulsif-a-ultrasons-pour-la-maison"
+            "text": "Livraison partout en France",
+            "url": ""
           }
         },
         "m2": {
           "type": "message",
           "settings": {
-            "text": "↩️ Satisfait ou remboursé 30 jours",
+            "text": "Retours sous 14 jours",
             "url": ""
           }
         },
         "m3": {
           "type": "message",
           "settings": {
-            "text": "🔒 Paiement 100 % sécurisé",
+            "text": "Paiement 100 % sécurisé",
             "url": ""
           }
         }
@@ -47,8 +47,8 @@
         "cycle_speed": 5,
         "text_size": "text-xs",
         "navigation_mode": "arrows",
-        "background": "#15211D",
-        "text_color": "#F6F1E7"
+        "background": "#111111",
+        "text_color": "#F5F3EF"
       }
     },
     "header": {

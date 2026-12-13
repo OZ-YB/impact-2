@@ -12,23 +12,17 @@
     "hero": {
       "type": "image-with-text-overlay",
       "blocks": {
-        "s": {
-          "type": "subheading",
-          "settings": {
-            "text": "Répulsif à ultrasons · Marque française"
-          }
-        },
         "h": {
           "type": "heading",
           "settings": {
-            "text": "Votre logement est propre. Les cafards, eux, viennent d'ailleurs.",
+            "text": "ZIDASHOP",
             "heading_tag": "h1"
           }
         },
         "r": {
           "type": "richtext",
           "settings": {
-            "content": "<p>Tuyaux, fissures, logements voisins… Arrêtez d'attendre d'en voir un pour agir. Branchez ZONÉA, il travaille en continu.</p>"
+            "content": "<p>Le style homme, sans compromis.</p>"
           }
         },
         "b": {
@@ -36,15 +30,14 @@
           "settings": {
             "style": "fill",
             "size": "xl",
-            "text": "Je protège ma maison",
-            "url": "/products/zonea-repulsif-a-ultrasons-pour-la-maison",
-            "background": "#e58a2e",
-            "text_color": "#ffffff"
+            "text": "Découvrir la collection",
+            "url": "/collections/all",
+            "background": "#F5F3EF",
+            "text_color": "#111111"
           }
         }
       },
       "block_order": [
-        "s",
         "h",
         "r",
         "b"
@@ -54,477 +47,133 @@
         "allow_transparent_header": false,
         "enable_parallax": false,
         "image_size": "lg",
+        "image": "shopify://shop_images/IMG_1876.jpg",
+        "mobile_image": "shopify://shop_images/IMG_1876.jpg",
         "mobile_text_position": "place-self-end-center text-center",
-        "desktop_text_position": "sm:place-self-center-start sm:text-start",
-        "text_color": "#f6f1e7",
-        "overlay_color": "#15211d",
-        "overlay_opacity": 45
+        "desktop_text_position": "sm:place-self-end-start sm:text-start",
+        "text_color": "#ffffff",
+        "overlay_color": "#000000",
+        "overlay_opacity": 35
       }
     },
-    "marquee": {
-      "type": "scrolling-text",
+    "nouveautes": {
+      "type": "featured-collection",
       "settings": {
+        "products": [
+          "ensemble-simple",
+          "ensemble-classe",
+          "ensemble-classe-milano",
+          "ensemble-dinho",
+          "ensemble-zippe",
+          "ensemble-nardo",
+          "ensemble-zida",
+          "ensemble-basique"
+        ],
         "full_width": true,
-        "text": "Sans spray • Sans odeur • Inaudible pour vous • Branchez, c'est tout • Livraison offerte sur les packs 3 et 6 • 30 jours pour essayer •",
-        "text_size": "xsmall",
-        "text_style": "fill",
-        "scrolling_mode": "auto",
-        "scrolling_speed": 6,
-        "background": "#15211d",
-        "background_gradient": "",
-        "text_color": "#f6f1e7",
-        "text_gradient": ""
-      }
-    },
-    "problem": {
-      "type": "media-with-text",
-      "blocks": {
-        "p1": {
-          "type": "image",
-          "settings": {
-            "media_width": 50,
-            "media_position": "start",
-            "text_position": "place-self-center-start text-start",
-            "icon": "none",
-            "icon_width": 48,
-            "subheading": "Le vrai problème",
-            "title": "Le cafard que vous voyez n'est pas le problème.",
-            "content": "<p>Vous nettoyez tout, vous ne laissez rien traîner… et ils reviennent quand même. Parce qu'ils ne viennent pas forcément de chez vous : <strong>canalisations, fissures, passages autour des tuyaux, logements voisins.</strong></p><p>Le spray règle seulement celui que vous voyez. Les autres continuent de circuler par des passages que vous ne contrôlez pas.</p>",
-            "link_text": "Découvrir la solution",
-            "link_url": "/products/zonea-repulsif-a-ultrasons-pour-la-maison",
-            "background": "#fffdf8",
-            "background_gradient": "",
-            "text_color": "#15211d",
-            "text_gradient": "",
-            "button_background": "",
-            "button_text_color": ""
-          }
-        }
-      },
-      "block_order": [
-        "p1"
-      ],
-      "settings": {
-        "full_width": true,
-        "alternate_media_position": false,
-        "spacing": "small"
-      }
-    },
-    "steps": {
-      "type": "multi-column",
-      "blocks": {
-        "s1": {
-          "type": "item",
-          "settings": {
-            "column_size": "3",
-            "title": "1. Branchez",
-            "heading_tag": "h4",
-            "content": "<p>Sur une prise dégagée de la pièce à protéger : cuisine, salle de bain, chambre, entrée.</p>",
-            "link_url": "",
-            "link_text": "",
-            "link_style": "link"
-          }
-        },
-        "s2": {
-          "type": "item",
-          "settings": {
-            "column_size": "3",
-            "title": "2. Laissez fonctionner",
-            "heading_tag": "h4",
-            "content": "<p>ZONÉA émet des ultrasons en continu, jour et nuit. Sans bruit pour vous, sans odeur, sans produit.</p>",
-            "link_url": "",
-            "link_text": "",
-            "link_style": "link"
-          }
-        },
-        "s3": {
-          "type": "item",
-          "settings": {
-            "column_size": "3",
-            "title": "3. Retrouvez votre tranquillité",
-            "heading_tag": "h4",
-            "content": "<p>Plus besoin de pulvériser, de poser des pièges ni de vérifier chaque soir. Vous reprenez le contrôle.</p>",
-            "link_url": "",
-            "link_text": "",
-            "link_style": "link"
-          }
-        }
-      },
-      "block_order": [
-        "s1",
-        "s2",
-        "s3"
-      ],
-      "settings": {
-        "full_width": true,
-        "stack_on_mobile": false,
-        "gap": "medium",
-        "text_alignment": "start",
-        "subheading": "Simple comme une prise",
-        "title": "Comment ça marche",
+        "stack_products": true,
+        "show_progress_bar": false,
+        "products_count": 8,
+        "products_per_row_mobile": "2",
+        "products_per_row_desktop": 4,
+        "subheading": "",
+        "title": "Les nouveautés",
         "content": "",
-        "background": "#f6f1e7",
-        "background_gradient": "",
-        "text_color": "#15211d"
+        "link_url": "/collections/all",
+        "link_text": "Tout voir"
       }
     },
-    "product": {
-      "type": "featured-product",
+    "collections": {
+      "type": "collection-list",
       "blocks": {
-        "rating": {
-          "type": "liquid",
+        "c1": {
+          "type": "collection",
           "settings": {
-            "liquid": "{% render 'zonea-rating' %}"
+            "collection": "la-classe-a-l-italienne",
+            "image": "shopify://shop_images/IMG_4294_5533b1fa-36ce-4e45-a334-9465b5df19c9.jpg",
+            "title": "La classe à l'italienne",
+            "url": "",
+            "heading_tag": "h3",
+            "text_position": "place-self-end-start text-start",
+            "text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 25
           }
         },
-        "title": {
-          "type": "title",
+        "c2": {
+          "type": "collection",
           "settings": {
-            "heading_tag": "h2"
-          }
-        },
-        "variant_picker": {
-          "type": "variant_picker",
-          "settings": {
-            "hide_sold_out_variants": false,
-            "stack_blocks": true,
-            "selector_style": "block",
-            "swatch_selector_style": "none",
-            "variant_image_options": "",
-            "size_chart_page": ""
-          }
-        },
-        "packs": {
-          "type": "liquid",
-          "settings": {
-            "liquid": "{% render 'zonea-packs', product: product %}"
-          }
-        },
-        "buy_buttons": {
-          "type": "buy_buttons",
-          "settings": {
-            "show_payment_button": false,
-            "show_gift_card_recipient": false,
-            "atc_button_background": "#e58a2e",
-            "atc_button_text_color": "#ffffff",
-            "payment_button_background": "",
-            "payment_button_text_color": ""
-          }
-        },
-        "trust": {
-          "type": "liquid",
-          "settings": {
-            "liquid": "{% render 'zonea-trust' %}"
+            "image": "shopify://shop_images/IMG_4406.jpg",
+            "title": "Tous les ensembles",
+            "url": "/collections/all",
+            "heading_tag": "h3",
+            "text_position": "place-self-end-start text-start",
+            "text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 25
           }
         }
       },
       "block_order": [
-        "rating",
-        "title",
-        "variant_picker",
-        "packs",
-        "buy_buttons",
-        "trust"
+        "c1",
+        "c2"
       ],
       "settings": {
         "full_width": true,
-        "product": "zonea-repulsif-a-ultrasons-pour-la-maison",
-        "desktop_media_width": 55,
-        "desktop_media_layout": "carousel_thumbnails_bottom",
-        "mobile_media_size": "expanded",
-        "mobile_carousel_control": "floating_dots",
-        "enable_video_autoplay": true,
-        "enable_video_looping": false,
-        "enable_image_zoom": true,
-        "max_image_zoom_level": 3,
-        "background": "#fffdf8",
-        "background_gradient": "",
-        "text_color": "#15211d",
-        "input_background": "rgba(0,0,0,0)",
-        "input_text_color": ""
-      }
-    },
-    "compare": {
-      "type": "feature-chart",
-      "blocks": {
-        "h": {
-          "type": "headings",
-          "settings": {
-            "heading_1": "Méthode",
-            "heading_2": "Aucun produit chimique",
-            "heading_3": "Aucune odeur",
-            "heading_4": "Rien à racheter chaque mois",
-            "heading_5": "Fonctionne en continu, jour et nuit",
-            "heading_6": "Aucune manipulation au quotidien",
-            "heading_7": "",
-            "heading_8": "",
-            "heading_9": "",
-            "heading_10": "",
-            "heading_11": "",
-            "heading_12": "",
-            "heading_13": "",
-            "heading_14": "",
-            "heading_15": "",
-            "heading_16": "",
-            "heading_17": "",
-            "heading_18": "",
-            "heading_19": "",
-            "heading_20": ""
-          }
-        },
-        "v1": {
-          "type": "values",
-          "settings": {
-            "product": "",
-            "value_1": "<p>ZONÉA</p>",
-            "value_2": "<p>✓</p>",
-            "value_3": "<p>✓</p>",
-            "value_4": "<p>✓</p>",
-            "value_5": "<p>✓</p>",
-            "value_6": "<p>✓</p>",
-            "value_7": "",
-            "value_8": "",
-            "value_9": "",
-            "value_10": "",
-            "value_11": "",
-            "value_12": "",
-            "value_13": "",
-            "value_14": "",
-            "value_15": "",
-            "value_16": "",
-            "value_17": "",
-            "value_18": "",
-            "value_19": "",
-            "value_20": "",
-            "view_button_background": "",
-            "view_button_text_color": ""
-          }
-        },
-        "v2": {
-          "type": "values",
-          "settings": {
-            "product": "",
-            "value_1": "<p>Sprays / bombes</p>",
-            "value_2": "<p>✗</p>",
-            "value_3": "<p>✗</p>",
-            "value_4": "<p>✗</p>",
-            "value_5": "<p>✗</p>",
-            "value_6": "<p>✗</p>",
-            "value_7": "",
-            "value_8": "",
-            "value_9": "",
-            "value_10": "",
-            "value_11": "",
-            "value_12": "",
-            "value_13": "",
-            "value_14": "",
-            "value_15": "",
-            "value_16": "",
-            "value_17": "",
-            "value_18": "",
-            "value_19": "",
-            "value_20": "",
-            "view_button_background": "",
-            "view_button_text_color": ""
-          }
-        },
-        "v3": {
-          "type": "values",
-          "settings": {
-            "product": "",
-            "value_1": "<p>Pièges / gels</p>",
-            "value_2": "<p>✗</p>",
-            "value_3": "<p>✓</p>",
-            "value_4": "<p>✗</p>",
-            "value_5": "<p>✗</p>",
-            "value_6": "<p>✗</p>",
-            "value_7": "",
-            "value_8": "",
-            "value_9": "",
-            "value_10": "",
-            "value_11": "",
-            "value_12": "",
-            "value_13": "",
-            "value_14": "",
-            "value_15": "",
-            "value_16": "",
-            "value_17": "",
-            "value_18": "",
-            "value_19": "",
-            "value_20": "",
-            "view_button_background": "",
-            "view_button_text_color": ""
-          }
-        }
-      },
-      "block_order": [
-        "h",
-        "v1",
-        "v2",
-        "v3"
-      ],
-      "settings": {
-        "full_width": true,
-        "subheading": "Comparatif",
-        "title": "Pourquoi changer de méthode ?",
-        "content": "<p>Les sprays et les pièges demandent d'agir encore et encore. ZONÉA travaille en continu, sans que vous ayez à y penser.</p>",
-        "button_text": "",
-        "button_url": "",
-        "text_position": "center",
-        "max_rows": 10,
-        "view_all_text": "View all",
-        "view_less_text": "View less",
-        "view_product": "View",
-        "viewing_product": "",
-        "show_product_swatch": true,
-        "background": "#fffdf8",
-        "background_gradient": "",
-        "text_color": "#15211d",
-        "heading_color": "",
-        "heading_gradient": "",
-        "button_background": "",
-        "button_text_color": "",
-        "chart_background": "#f6f1e7",
-        "chart_text_color": "#15211d",
-        "chart_true_false_color": ""
-      }
-    },
-    "reviews": {
-      "type": "zonea-reviews",
-      "settings": {
-        "subheading": "Ils ont retrouvé leur tranquillité",
-        "title": "Avis de nos clients",
-        "page_size": 6,
-        "empty_title": "Les avis de nos clients arrivent",
-        "empty_text": "Nous publions uniquement des avis authentiques de clients ZONÉA, avec leur accord.",
-        "background": "#f6f1e7"
-      }
-    },
-    "promise": {
-      "type": "rich-text",
-      "blocks": {
-        "i": {
-          "type": "icon",
-          "settings": {
-            "icon": "picto-award-gift",
-            "icon_width": 48,
-            "icon_background_type": "circle",
-            "icon_background": "#e58a2e",
-            "icon_color": "#ffffff"
-          }
-        },
-        "t": {
-          "type": "heading",
-          "settings": {
-            "text": "30 jours pour l'essayer chez vous",
-            "heading_tag": "h2",
-            "text_color": "",
-            "gradient": ""
-          }
-        },
-        "c": {
-          "type": "richtext",
-          "settings": {
-            "content": "<p>Branchez ZONÉA, vivez avec pendant 30 jours. S'il ne vous convient pas, on vous rembourse. Simple.</p>"
-          }
-        },
-        "btn": {
-          "type": "button",
-          "settings": {
-            "style": "fill",
-            "size": "lg",
-            "text": "Choisir mon pack",
-            "url": "/products/zonea-repulsif-a-ultrasons-pour-la-maison",
-            "background": "#e58a2e",
-            "text_color": "#ffffff"
-          }
-        }
-      },
-      "block_order": [
-        "i",
-        "t",
-        "c",
-        "btn"
-      ],
-      "settings": {
-        "full_width": true,
-        "content_width": "medium",
-        "text_position": "center",
-        "background": "#15211d",
-        "background_gradient": "",
-        "text_color": "#f6f1e7"
-      }
-    },
-    "faq": {
-      "type": "faq",
-      "blocks": {
-        "q1": {
-          "type": "item",
-          "settings": {
-            "title": "Est-ce que je vais entendre l'appareil ?",
-            "content": "<p>Non. Les ultrasons sont au-delà de ce que l'oreille humaine perçoit. Seul un petit voyant lumineux indique qu'il fonctionne.</p>"
-          }
-        },
-        "q2": {
-          "type": "item",
-          "settings": {
-            "title": "Et mes animaux de compagnie ?",
-            "content": "<p>Les chiens et les chats peuvent percevoir certains ultrasons : si votre animal semble gêné, placez l'appareil dans une autre pièce. <strong>N'installez pas ZONÉA dans la pièce où vivent des rongeurs ou petits animaux</strong> (hamster, lapin, cochon d'Inde, furet), ni près d'un aquarium.</p>"
-          }
-        },
-        "q3": {
-          "type": "item",
-          "settings": {
-            "title": "Combien de temps avant de voir une différence ?",
-            "content": "<p>Cela dépend de chaque logement (accès, voisinage, saison). Laissez ZONÉA fonctionner en continu, un appareil par pièce concernée. Vous avez 30 jours pour juger : s'il ne vous convient pas, on vous rembourse.</p>"
-          }
-        },
-        "q6": {
-          "type": "item",
-          "settings": {
-            "title": "Quels sont les délais de livraison ?",
-            "content": "<p>France : 6 à 10 jours ouvrés · Belgique : 8 à 12 jours ouvrés · Suisse : 7 à 11 jours ouvrés. Livraison offerte sur les packs de 3 et de 6.</p>"
-          }
-        }
-      },
-      "block_order": [
-        "q1",
-        "q2",
-        "q3",
-        "q6"
-      ],
-      "settings": {
-        "full_width": false,
-        "subheading": "Vos questions",
-        "title": "Questions fréquentes",
+        "stack_collections": true,
+        "collections_per_row_mobile": "1",
+        "collections_per_row": 2,
+        "show_progress_bar": false,
+        "subheading": "",
+        "title": "Trouve ta pièce",
         "content": "",
-        "team_avatar_width": 160,
-        "support_hours": "Our customer support is available Monday to Friday: 8am-8:30pm.",
-        "answer_time": "Average answer time: 24h",
-        "button_text": "Toutes les questions",
-        "button_url": "/pages/faq",
-        "text_position": "start",
-        "background": "#f6f1e7",
-        "background_gradient": "",
-        "text_color": "#15211d",
-        "heading_color": "",
-        "heading_gradient": "",
-        "button_background": "",
-        "button_text_color": "",
-        "accordion_background": "",
-        "accordion_text_color": ""
+        "link_url": "/collections/all",
+        "link_text": "Tout voir"
+      }
+    },
+    "confiance": {
+      "type": "text-with-icons",
+      "blocks": {
+        "i1": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-truck",
+            "title": "Livraison partout en France",
+            "content": "<p>Expédiée avec soin depuis notre showroom.</p>"
+          }
+        },
+        "i2": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-return",
+            "title": "Retours sous 14 jours",
+            "content": "<p>Échange ou remboursement, simplement.</p>"
+          }
+        },
+        "i3": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-lock",
+            "title": "Paiement 100 % sécurisé",
+            "content": "<p>Tes données bancaires sont protégées.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "i1",
+        "i2",
+        "i3"
+      ],
+      "settings": {
+        "full_width": true,
+        "stack_on_mobile": true,
+        "title": ""
       }
     }
   },
   "order": [
     "hero",
-    "marquee",
-    "problem",
-    "steps",
-    "product",
-    "compare",
-    "reviews",
-    "promise",
-    "faq"
+    "nouveautes",
+    "collections",
+    "confiance"
   ]
 }

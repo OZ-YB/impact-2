@@ -17,8 +17,8 @@
         "about": {
           "type": "text",
           "settings": {
-            "title": "ZONÉA",
-            "content": "<p>Marque française. Une façon simple de protéger votre logement des cafards : on branche, et on n'y pense plus.</p>"
+            "title": "ZIDASHOP",
+            "content": "<p>Mode homme. Retrouve nos pièces dans notre showroom et en ligne, livrées partout en France.</p>"
           }
         },
         "links": {
@@ -33,8 +33,8 @@
           "type": "newsletter",
           "settings": {
             "heading_size": "h5",
-            "title": "Conseils & offres",
-            "content": "<p>Recevez nos conseils pour garder une maison sereine.</p>"
+            "title": "Reste informé",
+            "content": "<p>Nouveautés et offres en avant-première.</p>"
           }
         }
       },
