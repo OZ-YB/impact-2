@@ -57,9 +57,9 @@
       "settings": {
         "enable_sticky": true,
         "hide_on_scroll": false,
-        "logo": "{{shop.brand.logo}}",
-        "logo_max_width": 70,
-        "logo_mobile_max_width": 50,
+        "logo": "shopify://shop_images/zidashop-luxe-complet-noir_1.png",
+        "logo_max_width": 150,
+        "logo_mobile_max_width": 100,
         "menu": "menu-zidashop",
         "menu_open_trigger": "click",
         "opening_from": "bottom",
