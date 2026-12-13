@@ -18,7 +18,7 @@
           "type": "text",
           "settings": {
             "title": "ZIDASHOP",
-            "content": "<p>Mode homme. Retrouve nos pièces dans notre showroom et en ligne, livrées partout en France.</p>"
+            "content": "<p>Mode homme. Retrouve nos pièces dans notre showroom aux Mureaux (78) et en ligne, livrées partout en France.</p>"
           }
         },
         "links": {
@@ -35,7 +35,8 @@
             "heading_size": "h5",
             "title": "Reste informé",
             "content": "<p>Nouveautés et offres en avant-première.</p>"
-          }
+          },
+          "disabled": true
         }
       },
       "block_order": [

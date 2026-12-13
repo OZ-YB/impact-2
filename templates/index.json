@@ -210,6 +210,37 @@
         "link_url": "/collections/meilleures-ventes",
         "link_text": "Tout voir"
       }
+    },
+    "showroom": {
+      "type": "media-with-text",
+      "blocks": {
+        "s1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_4302.jpg",
+            "media_width": 50,
+            "media_position": "end",
+            "text_position": "place-self-center-start text-start",
+            "icon": "picto-pin",
+            "title": "Viens essayer au showroom",
+            "content": "<p>Touche les matières, essaie ta taille et repars avec ta tenue.</p><p><strong>35 avenue de l’Europe, 78130 Les Mureaux</strong></p><p>Lundi au vendredi : 8h – 12h et 13h – 17h<br/>Samedi et dimanche : 10h – 00h</p>",
+            "link_text": "Voir l’itinéraire",
+            "link_url": "https://www.google.com/maps/search/?api=1&query=35+avenue+de+l%27Europe+78130+Les+Mureaux",
+            "background": "#FFFFFF",
+            "text_color": "#111111",
+            "button_background": "#111111",
+            "button_text_color": "#FFFFFF"
+          }
+        }
+      },
+      "block_order": [
+        "s1"
+      ],
+      "settings": {
+        "full_width": true,
+        "alternate_media_position": false,
+        "spacing": "small"
+      }
     }
   },
   "order": [
@@ -217,6 +248,7 @@
     "collections",
     "nouveautes",
     "best",
+    "showroom",
     "confiance"
   ]
 }
