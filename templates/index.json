@@ -30,8 +30,8 @@
           "settings": {
             "style": "fill",
             "size": "xl",
-            "text": "Découvrir la collection",
-            "url": "/collections/all",
+            "text": "Découvrir les ensembles",
+            "url": "/collections/ensembles",
             "background": "#F5F3EF",
             "text_color": "#111111"
           }
@@ -78,13 +78,27 @@
         "subheading": "",
         "title": "Les nouveautés",
         "content": "",
-        "link_url": "/collections/all",
+        "link_url": "/collections/nouveautes",
         "link_text": "Tout voir"
       }
     },
     "collections": {
       "type": "collection-list",
       "blocks": {
+        "c0": {
+          "type": "collection",
+          "settings": {
+            "collection": "ensembles",
+            "image": "shopify://shop_images/IMG_0730.jpg",
+            "title": "Ensembles",
+            "url": "",
+            "heading_tag": "h3",
+            "text_position": "place-self-end-start text-start",
+            "text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 25
+          }
+        },
         "c1": {
           "type": "collection",
           "settings": {
@@ -102,9 +116,10 @@
         "c2": {
           "type": "collection",
           "settings": {
+            "collection": "nouveautes",
             "image": "shopify://shop_images/IMG_4406.jpg",
-            "title": "Tous les ensembles",
-            "url": "/collections/all",
+            "title": "Nouveautés",
+            "url": "",
             "heading_tag": "h3",
             "text_position": "place-self-end-start text-start",
             "text_color": "#ffffff",
@@ -114,6 +129,7 @@
         }
       },
       "block_order": [
+        "c0",
         "c1",
         "c2"
       ],
@@ -121,12 +137,12 @@
         "full_width": true,
         "stack_collections": true,
         "collections_per_row_mobile": "1",
-        "collections_per_row": 2,
+        "collections_per_row": 3,
         "show_progress_bar": false,
         "subheading": "",
         "title": "Trouve ta pièce",
         "content": "",
-        "link_url": "/collections/all",
+        "link_url": "/collections",
         "link_text": "Tout voir"
       }
     },
@@ -156,24 +172,51 @@
             "title": "Paiement 100 % sécurisé",
             "content": "<p>Tes données bancaires sont protégées.</p>"
           }
+        },
+        "i4": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-customer-support",
+            "title": "Une question ?",
+            "content": "<p><a href=\"/pages/contact\">Écris-nous</a>, on te répond vite.</p>"
+          }
         }
       },
       "block_order": [
         "i1",
         "i2",
-        "i3"
+        "i3",
+        "i4"
       ],
       "settings": {
         "full_width": true,
         "stack_on_mobile": true,
         "title": ""
       }
+    },
+    "best": {
+      "type": "featured-collection",
+      "settings": {
+        "collection": "meilleures-ventes",
+        "full_width": true,
+        "stack_products": false,
+        "show_progress_bar": true,
+        "products_count": 8,
+        "products_per_row_mobile": "2",
+        "products_per_row_desktop": 4,
+        "subheading": "",
+        "title": "Meilleures ventes",
+        "content": "",
+        "link_url": "/collections/meilleures-ventes",
+        "link_text": "Tout voir"
+      }
     }
   },
   "order": [
     "hero",
-    "nouveautes",
     "collections",
+    "nouveautes",
+    "best",
     "confiance"
   ]
 }
