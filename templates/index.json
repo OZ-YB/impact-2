@@ -116,9 +116,9 @@
         "c2": {
           "type": "collection",
           "settings": {
-            "collection": "nouveautes",
+            "collection": "vetements",
             "image": "shopify://shop_images/IMG_4406.jpg",
-            "title": "Nouveautés",
+            "title": "Tous les vêtements",
             "url": "",
             "heading_tag": "h3",
             "text_position": "place-self-end-start text-start",
@@ -140,7 +140,7 @@
         "collections_per_row": 3,
         "show_progress_bar": false,
         "subheading": "",
-        "title": "Trouve ta pièce",
+        "title": "Vêtements",
         "content": "",
         "link_url": "/collections",
         "link_text": "Tout voir"
@@ -241,13 +241,113 @@
         "alternate_media_position": false,
         "spacing": "small"
       }
+    },
+    "univers": {
+      "type": "image-link-blocks",
+      "blocks": {
+        "u1": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/IMG_1876.jpg",
+            "stretch_image": true,
+            "link_text": "Vêtements",
+            "link_url": "/collections/vetements",
+            "background": "#111111",
+            "text_color": "#FFFFFF",
+            "overlay_color": "#000000",
+            "overlay_opacity": 35
+          }
+        },
+        "u2": {
+          "type": "item",
+          "settings": {
+            "stretch_image": true,
+            "link_text": "Parfums",
+            "link_url": "/collections/parfums",
+            "background": "#111111",
+            "text_color": "#FFFFFF",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        },
+        "u3": {
+          "type": "item",
+          "settings": {
+            "stretch_image": true,
+            "link_text": "Tech & Accessoires",
+            "link_url": "/collections/tech-accessoires",
+            "background": "#111111",
+            "text_color": "#FFFFFF",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "u1",
+        "u2",
+        "u3"
+      ],
+      "settings": {
+        "full_width": true,
+        "block_size": "small",
+        "subheading": "",
+        "title": "",
+        "content": ""
+      },
+      "custom_css": [
+        ".image-link-blocks{--image-link-blocks-item-width:29vw!important}",
+        ".content-over-media{aspect-ratio:3/4}",
+        ".content-over-media>:is(img,svg){object-fit:cover;height:100%}",
+        ".bold{text-transform:uppercase;letter-spacing:.08em;font-size:.8rem}",
+        "@media (min-width:700px){.image-link-blocks{--image-link-blocks-grid:auto/auto-flow calc(var(--container-inner-width)/3 - var(--grid-gutter)*2/3)!important}.content-over-media{aspect-ratio:4/3}.bold{font-size:1.4rem}}"
+      ]
+    },
+    "parfums": {
+      "type": "featured-collection",
+      "settings": {
+        "collection": "parfums",
+        "full_width": true,
+        "stack_products": false,
+        "show_progress_bar": true,
+        "products_count": 8,
+        "products_per_row_mobile": "2",
+        "products_per_row_desktop": 4,
+        "subheading": "",
+        "title": "Parfums",
+        "content": "<p>À retirer au showroom des Mureaux.</p>",
+        "link_url": "/collections/parfums",
+        "link_text": "Tout voir"
+      },
+      "disabled": true
+    },
+    "tech": {
+      "type": "featured-collection",
+      "settings": {
+        "collection": "tech-accessoires",
+        "full_width": true,
+        "stack_products": false,
+        "show_progress_bar": true,
+        "products_count": 8,
+        "products_per_row_mobile": "2",
+        "products_per_row_desktop": 4,
+        "subheading": "",
+        "title": "Tech & Accessoires",
+        "content": "",
+        "link_url": "/collections/tech-accessoires",
+        "link_text": "Tout voir"
+      },
+      "disabled": true
     }
   },
   "order": [
+    "univers",
     "hero",
     "collections",
     "nouveautes",
     "best",
+    "parfums",
+    "tech",
     "showroom",
     "confiance"
   ]
