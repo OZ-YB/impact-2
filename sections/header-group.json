@@ -21,13 +21,6 @@
             "url": "/collections/all"
           }
         },
-        "m1": {
-          "type": "message",
-          "settings": {
-            "text": "PAIEMENT EN PLUSIEURS FOIS AVEC KLARNA",
-            "url": ""
-          }
-        },
         "m2": {
           "type": "message",
           "settings": {
@@ -52,7 +45,6 @@
       },
       "block_order": [
         "m0",
-        "m1",
         "m2",
         "m3",
         "m4"
@@ -62,7 +54,7 @@
         "autoplay": true,
         "cycle_speed": 4,
         "text_size": "text-xs",
-        "navigation_mode": "arrows",
+        "navigation_mode": "scrolling",
         "background": "#111111",
         "text_color": "#F5F3EF",
         "scrolling_speed": 20
