@@ -1,0 +1,64 @@
+{%- comment -%}Compte à rebours fêtes ZidaShop{%- endcomment -%}
+<style>
+  #shopify-section-{{ section.id }} .zs-cd { background: {{ section.settings.background }}; color: {{ section.settings.text_color }}; text-align: center; padding: 28px 16px; }
+  #shopify-section-{{ section.id }} .zs-cd__title { margin: 0 0 4px; font-size: 1.1rem; letter-spacing: .12em; text-transform: uppercase; color: inherit; }
+  #shopify-section-{{ section.id }} .zs-cd__text { margin: 0 0 16px; opacity: .8; font-size: .9rem; }
+  #shopify-section-{{ section.id }} .zs-cd__timer { display: flex; justify-content: center; gap: 12px; margin-bottom: 18px; }
+  #shopify-section-{{ section.id }} .zs-cd__unit { min-width: 64px; border: 1px solid currentColor; padding: 10px 6px; }
+  #shopify-section-{{ section.id }} .zs-cd__num { display: block; font-size: 1.6rem; font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
+  #shopify-section-{{ section.id }} .zs-cd__label { display: block; font-size: .65rem; letter-spacing: .1em; text-transform: uppercase; margin-top: 6px; opacity: .8; }
+  #shopify-section-{{ section.id }} .zs-cd__link { display: inline-block; padding: 12px 28px; background: {{ section.settings.text_color }}; color: {{ section.settings.background }}; text-transform: uppercase; letter-spacing: .08em; font-size: .8rem; font-weight: 700; text-decoration: none; }
+  @media (min-width: 700px) {
+    #shopify-section-{{ section.id }} .zs-cd { padding: 40px 24px; }
+    #shopify-section-{{ section.id }} .zs-cd__title { font-size: 1.5rem; }
+    #shopify-section-{{ section.id }} .zs-cd__unit { min-width: 88px; }
+    #shopify-section-{{ section.id }} .zs-cd__num { font-size: 2.2rem; }
+  }
+</style>
+<div class="zs-cd" data-end="{{ section.settings.end_date | escape }}">
+  {%- if section.settings.title != blank -%}<h2 class="zs-cd__title">{{ section.settings.title | escape }}</h2>{%- endif -%}
+  {%- if section.settings.text != blank -%}<div class="zs-cd__text">{{ section.settings.text }}</div>{%- endif -%}
+  <div class="zs-cd__timer" role="timer" aria-live="off">
+    <div class="zs-cd__unit"><span class="zs-cd__num" data-u="d">0</span><span class="zs-cd__label">Jours</span></div>
+    <div class="zs-cd__unit"><span class="zs-cd__num" data-u="h">00</span><span class="zs-cd__label">Heures</span></div>
+    <div class="zs-cd__unit"><span class="zs-cd__num" data-u="m">00</span><span class="zs-cd__label">Minutes</span></div>
+    <div class="zs-cd__unit"><span class="zs-cd__num" data-u="s">00</span><span class="zs-cd__label">Secondes</span></div>
+  </div>
+  {%- if section.settings.link_text != blank -%}<a class="zs-cd__link" href="{{ section.settings.link_url | default: '/collections/all' }}">{{ section.settings.link_text | escape }}</a>{%- endif -%}
+</div>
+<script>
+  (function () {
+    var root = document.querySelector('#shopify-section-{{ section.id }} .zs-cd');
+    if (!root) return;
+    var end = new Date(root.getAttribute('data-end')).getTime();
+    if (isNaN(end)) return;
+    function pad(n) { return n < 10 ? '0' + n : '' + n; }
+    function tick() {
+      var diff = end - Date.now();
+      if (diff <= 0) { root.parentElement.style.display = 'none'; return; }
+      var s = Math.floor(diff / 1000);
+      root.querySelector('[data-u="d"]').textContent = Math.floor(s / 86400);
+      root.querySelector('[data-u="h"]').textContent = pad(Math.floor(s % 86400 / 3600));
+      root.querySelector('[data-u="m"]').textContent = pad(Math.floor(s % 3600 / 60));
+      root.querySelector('[data-u="s"]').textContent = pad(s % 60);
+    }
+    tick();
+    setInterval(tick, 1000);
+  })();
+</script>
+{% schema %}
+{
+  "name": "Compte à rebours",
+  "class": "shopify-section--countdown-fetes",
+  "settings": [
+    { "type": "text", "id": "title", "label": "Titre", "default": "Noël approche" },
+    { "type": "richtext", "id": "text", "label": "Texte" },
+    { "type": "text", "id": "end_date", "label": "Fin du compte à rebours", "info": "Format : 2026-12-24T23:59:00+01:00", "default": "2026-12-24T23:59:00+01:00" },
+    { "type": "text", "id": "link_text", "label": "Texte du bouton", "default": "Trouver un cadeau" },
+    { "type": "url", "id": "link_url", "label": "Lien du bouton" },
+    { "type": "color", "id": "background", "label": "Fond", "default": "#111111" },
+    { "type": "color", "id": "text_color", "label": "Texte", "default": "#F5F3EF" }
+  ],
+  "presets": [{ "name": "Compte à rebours" }]
+}
+{% endschema %}

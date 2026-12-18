@@ -14,39 +14,55 @@
     "announcement-bar": {
       "type": "announcement-bar",
       "blocks": {
+        "m0": {
+          "type": "message",
+          "settings": {
+            "text": "NOËL · OFFREZ ZIDASHOP",
+            "url": "/collections/all"
+          }
+        },
         "m1": {
           "type": "message",
           "settings": {
-            "text": "Livraison partout en France",
+            "text": "PAIEMENT EN PLUSIEURS FOIS AVEC KLARNA",
             "url": ""
           }
         },
         "m2": {
           "type": "message",
           "settings": {
-            "text": "Retours sous 14 jours",
+            "text": "RETOURS SOUS 14 JOURS",
             "url": ""
           }
         },
         "m3": {
           "type": "message",
           "settings": {
-            "text": "Paiement 100 % sécurisé",
+            "text": "SHOWROOM AUX MUREAUX · OUVERT 7J/7",
+            "url": "/pages/contact"
+          }
+        },
+        "m4": {
+          "type": "message",
+          "settings": {
+            "text": "PAIEMENT 100 % SÉCURISÉ",
             "url": ""
           }
         }
       },
       "block_order": [
+        "m0",
         "m1",
         "m2",
-        "m3"
+        "m3",
+        "m4"
       ],
       "settings": {
         "enable_sticky": false,
         "autoplay": true,
-        "cycle_speed": 5,
+        "cycle_speed": 4,
         "text_size": "text-xs",
-        "navigation_mode": "scrolling",
+        "navigation_mode": "arrows",
         "background": "#111111",
         "text_color": "#F5F3EF",
         "scrolling_speed": 20

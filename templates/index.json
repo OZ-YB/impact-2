@@ -30,8 +30,8 @@
           "settings": {
             "style": "fill",
             "size": "xl",
-            "text": "Découvrir les ensembles",
-            "url": "/collections/ensembles",
+            "text": "Découvrir la boutique",
+            "url": "/collections/all",
             "background": "#F5F3EF",
             "text_color": "#111111"
           }
@@ -59,16 +59,6 @@
     "nouveautes": {
       "type": "featured-collection",
       "settings": {
-        "products": [
-          "ensemble-simple",
-          "ensemble-classe",
-          "ensemble-classe-milano",
-          "ensemble-dinho",
-          "ensemble-zippe",
-          "ensemble-nardo",
-          "ensemble-zida",
-          "ensemble-basique"
-        ],
         "full_width": true,
         "stack_products": true,
         "show_progress_bar": false,
@@ -76,10 +66,11 @@
         "products_per_row_mobile": "2",
         "products_per_row_desktop": 4,
         "subheading": "",
-        "title": "Les nouveautés",
+        "title": "La nouvelle collection",
         "content": "",
-        "link_url": "/collections/nouveautes",
-        "link_text": "Tout voir"
+        "link_url": "/collections/vetements",
+        "link_text": "Tout voir",
+        "collection": "vetements"
       }
     },
     "collections": {
@@ -144,7 +135,8 @@
         "content": "",
         "link_url": "/collections",
         "link_text": "Tout voir"
-      }
+      },
+      "disabled": true
     },
     "confiance": {
       "type": "text-with-icons",
@@ -162,7 +154,7 @@
           "settings": {
             "icon": "picto-return",
             "title": "Retours sous 14 jours",
-            "content": "<p>Échange ou remboursement, simplement.</p>"
+            "content": "<p>Échange ou remboursement, sans complication.</p>"
           }
         },
         "i3": {
@@ -170,15 +162,15 @@
           "settings": {
             "icon": "picto-lock",
             "title": "Paiement 100 % sécurisé",
-            "content": "<p>Tes données bancaires sont protégées.</p>"
+            "content": "<p>Données chiffrées. CB, Visa, Mastercard, Apple Pay, Google Pay et Klarna.</p>"
           }
         },
         "i4": {
           "type": "item",
           "settings": {
             "icon": "picto-customer-support",
-            "title": "Une question ?",
-            "content": "<p><a href=\"/pages/contact\">Écris-nous</a>, on te répond vite.</p>"
+            "title": "Un conseiller à votre écoute",
+            "content": "<p><a href=\"/pages/contact\">Écrivez-nous</a>, nous répondons rapidement.</p>"
           }
         }
       },
@@ -209,7 +201,8 @@
         "content": "",
         "link_url": "/collections/meilleures-ventes",
         "link_text": "Tout voir"
-      }
+      },
+      "disabled": true
     },
     "showroom": {
       "type": "media-with-text",
@@ -221,10 +214,10 @@
             "media_width": 50,
             "media_position": "end",
             "text_position": "place-self-center-start text-start",
-            "icon": "picto-pin",
-            "title": "Viens essayer au showroom",
-            "content": "<p>Touche les matières, essaie ta taille et repars avec ta tenue.</p><p><strong>35 avenue de l’Europe, 78130 Les Mureaux</strong></p><p>Lundi au vendredi : 8h – 12h et 13h – 17h<br/>Samedi et dimanche : 10h – 00h</p>",
-            "link_text": "Voir l’itinéraire",
+            "icon": "none",
+            "title": "Le showroom ZidaShop",
+            "content": "<p>Découvrez nos pièces dans l’intimité de notre showroom. Matières, coupes, finitions : prenez le temps de choisir, nous vous conseillons personnellement.</p><p><strong>35 avenue de l’Europe, 78130 Les Mureaux</strong></p><p>Du lundi au vendredi : 8h – 12h et 13h – 17h<br/>Samedi et dimanche : 10h – 00h</p>",
+            "link_text": "Préparer ma visite",
             "link_url": "https://www.google.com/maps/search/?api=1&query=35+avenue+de+l%27Europe+78130+Les+Mureaux",
             "background": "#FFFFFF",
             "text_color": "#111111",
@@ -299,7 +292,7 @@
         ".image-link-blocks{--image-link-blocks-item-width:29vw!important}",
         ".content-over-media{aspect-ratio:3/4}",
         ".content-over-media>:is(img,svg){object-fit:cover;height:100%}",
-        ".bold{text-transform:uppercase;letter-spacing:.08em;font-size:.8rem}",
+        ".bold{text-transform:uppercase;letter-spacing:.04em;font-size:.68rem}",
         "@media (min-width:700px){.image-link-blocks{--image-link-blocks-grid:auto/auto-flow calc(var(--container-inner-width)/3 - var(--grid-gutter)*2/3)!important}.content-over-media{aspect-ratio:4/3}.bold{font-size:1.4rem}}"
       ]
     },
@@ -338,17 +331,30 @@
         "link_text": "Tout voir"
       },
       "disabled": true
+    },
+    "fetes": {
+      "type": "countdown-fetes",
+      "settings": {
+        "title": "Noël approche",
+        "text": "<p>Offrez une pièce ZidaShop. Le cadeau qui fait la différence.</p>",
+        "end_date": "2026-12-24T23:59:00+01:00",
+        "link_text": "Trouver un cadeau",
+        "link_url": "/collections/all",
+        "background": "#111111",
+        "text_color": "#F5F3EF"
+      }
     }
   },
   "order": [
     "univers",
+    "fetes",
     "hero",
-    "collections",
     "nouveautes",
+    "showroom",
+    "confiance",
+    "collections",
     "best",
     "parfums",
-    "tech",
-    "showroom",
-    "confiance"
+    "tech"
   ]
 }

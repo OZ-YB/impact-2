@@ -12,32 +12,171 @@
     "main": {
       "type": "main-product",
       "blocks": {
-        "title": {"type": "title", "settings": {"heading_tag": "h1"}},
-        "price": {"type": "price", "settings": {"show_taxes_notice": false}},
-        "variant_picker": {"type": "variant_picker", "settings": {"hide_sold_out_variants": false, "stack_blocks": true, "selector_style": "block", "swatch_selector_style": "none", "size_chart_page": "guide-des-tailles"}},
-        "buy_buttons": {"type": "buy_buttons", "settings": {"show_payment_button": true, "show_gift_card_recipient": false, "atc_button_background": "#111111", "atc_button_text_color": "#ffffff"}},
-        "trust_line": {"type": "text", "settings": {"text": "<p>Livraison partout en France · Retours sous 14 jours · Paiement 100 % sécurisé</p>"}},
-        "description": {"type": "description", "settings": {"icon": "none", "collapse_content": false}},
-        "shipping": {"type": "collapsible_text", "settings": {"icon": "picto-truck", "title": "Livraison et retours", "content": "<p>Livraison partout en France.</p><p>Tu as 14 jours après réception pour nous retourner un article.</p>"}}
+        "title": {
+          "type": "title",
+          "settings": {
+            "heading_tag": "h1"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_taxes_notice": false
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "stack_blocks": true,
+            "selector_style": "block",
+            "swatch_selector_style": "none",
+            "size_chart_page": "guide-des-tailles"
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_payment_button": true,
+            "show_gift_card_recipient": false,
+            "atc_button_background": "#111111",
+            "atc_button_text_color": "#ffffff"
+          }
+        },
+        "trust_line": {
+          "type": "text",
+          "settings": {
+            "text": "<p>✓ Paiement 100 % sécurisé · ✓ Plusieurs fois avec Klarna<br/>✓ Retours sous 14 jours · ✓ Livraison partout en France</p>"
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "icon": "none",
+            "collapse_content": false
+          }
+        },
+        "shipping": {
+          "type": "collapsible_text",
+          "settings": {
+            "icon": "picto-truck",
+            "title": "Livraison et retours",
+            "content": "<p>Livraison partout en France.</p><p>Tu as 14 jours après réception pour nous retourner un article.</p>"
+          }
+        },
+        "payment": {
+          "type": "collapsible_text",
+          "settings": {
+            "icon": "picto-lock",
+            "title": "Paiement sécurisé",
+            "content": "<p>Vos données bancaires sont chiffrées et ne sont jamais stockées par ZidaShop. Le paiement passe par le système sécurisé de Shopify.</p><p>Moyens acceptés : CB, Visa, Mastercard, American Express, Apple Pay, Google Pay et Klarna.</p>"
+          }
+        }
       },
-      "block_order": ["title", "price", "variant_picker", "buy_buttons", "trust_line", "description", "shipping"],
-      "settings": {"full_width": true, "show_fixed_add_to_cart": true, "desktop_media_width": 55, "desktop_media_layout": "carousel_thumbnails_bottom", "mobile_media_size": "expanded", "mobile_carousel_control": "thumbnails", "enable_video_autoplay": true, "enable_video_looping": true, "enable_image_zoom": true, "max_image_zoom_level": 3}
+      "block_order": [
+        "title",
+        "price",
+        "variant_picker",
+        "buy_buttons",
+        "trust_line",
+        "description",
+        "shipping",
+        "payment"
+      ],
+      "settings": {
+        "full_width": true,
+        "show_fixed_add_to_cart": true,
+        "desktop_media_width": 55,
+        "desktop_media_layout": "carousel_thumbnails_bottom",
+        "mobile_media_size": "expanded",
+        "mobile_carousel_control": "thumbnails",
+        "enable_video_autoplay": true,
+        "enable_video_looping": true,
+        "enable_image_zoom": true,
+        "max_image_zoom_level": 3
+      }
     },
     "reassurance": {
       "type": "text-with-icons",
       "blocks": {
-        "ship": {"type": "item", "settings": {"icon": "picto-truck", "icon_background_type": "none", "icon_width": 28, "mobile_icon_width": 24, "title": "Livraison partout en France", "content": "<p>Expédiée depuis notre showroom</p>"}},
-        "back": {"type": "item", "settings": {"icon": "picto-return", "icon_background_type": "none", "icon_width": 28, "mobile_icon_width": 24, "title": "Retours sous 14 jours", "content": "<p>Simple et rapide</p>"}},
-        "pay": {"type": "item", "settings": {"icon": "picto-lock", "icon_background_type": "none", "icon_width": 28, "mobile_icon_width": 24, "title": "Paiement sécurisé", "content": "<p>Données bancaires protégées</p>"}},
-        "help": {"type": "item", "settings": {"icon": "picto-customer-support", "icon_background_type": "none", "icon_width": 28, "mobile_icon_width": 24, "title": "Une question ?", "content": "<p><a href=\"/pages/contact\">Écris-nous</a></p>"}}
+        "ship": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-truck",
+            "icon_background_type": "none",
+            "icon_width": 28,
+            "mobile_icon_width": 24,
+            "title": "Livraison partout en France",
+            "content": "<p>Expédiée depuis notre showroom</p>"
+          }
+        },
+        "back": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-return",
+            "icon_background_type": "none",
+            "icon_width": 28,
+            "mobile_icon_width": 24,
+            "title": "Retours sous 14 jours",
+            "content": "<p>Simple et rapide</p>"
+          }
+        },
+        "pay": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-lock",
+            "icon_background_type": "none",
+            "icon_width": 28,
+            "mobile_icon_width": 24,
+            "title": "Paiement sécurisé",
+            "content": "<p>CB, Apple Pay, Klarna</p>"
+          }
+        },
+        "help": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-customer-support",
+            "icon_background_type": "none",
+            "icon_width": 28,
+            "mobile_icon_width": 24,
+            "title": "Une question ?",
+            "content": "<p><a href=\"/pages/contact\">Écris-nous</a></p>"
+          }
+        }
       },
-      "block_order": ["ship", "back", "pay", "help"],
-      "settings": {"full_width": true, "stack_on_mobile": false, "text_alignment": "center", "icon_spacing": "small", "background": "#111111", "text_color": "#F5F3EF"}
+      "block_order": [
+        "ship",
+        "back",
+        "pay",
+        "help"
+      ],
+      "settings": {
+        "full_width": true,
+        "stack_on_mobile": false,
+        "text_alignment": "center",
+        "icon_spacing": "small",
+        "background": "#111111",
+        "text_color": "#F5F3EF"
+      }
     },
     "related": {
       "type": "related-products",
-      "settings": {"recommendations_count": 4, "full_width": true, "stack_products": true, "show_progress_bar": false, "products_per_row_mobile": "2", "products_per_row_desktop": 4, "subheading": "", "title": "Tu aimeras aussi", "content": ""}
+      "settings": {
+        "recommendations_count": 4,
+        "full_width": true,
+        "stack_products": true,
+        "show_progress_bar": false,
+        "products_per_row_mobile": "2",
+        "products_per_row_desktop": 4,
+        "subheading": "",
+        "title": "Tu aimeras aussi",
+        "content": ""
+      }
     }
   },
-  "order": ["main", "reassurance", "related"]
+  "order": [
+    "main",
+    "reassurance",
+    "related"
+  ]
 }
