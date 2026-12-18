@@ -49,6 +49,7 @@
     "show_vendor": false,
     "currency_code_enabled": false,
     "checkout_accent_color": "#111111",
-    "checkout_button_color": "#111111"
+    "checkout_button_color": "#111111",
+    "show_quick_buy": false
   }
 }
