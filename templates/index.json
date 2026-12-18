@@ -47,8 +47,8 @@
         "allow_transparent_header": false,
         "enable_parallax": false,
         "image_size": "lg",
-        "image": "shopify://shop_images/IMG_1876.jpg",
-        "mobile_image": "shopify://shop_images/IMG_1876.jpg",
+        "image": "shopify://shop_images/WhatsApp_Image_2026-12-18_at_11.26.03.jpg",
+        "mobile_image": "shopify://shop_images/WhatsApp_Image_2026-12-18_at_11.26.03.jpg",
         "mobile_text_position": "place-self-end-center text-center",
         "desktop_text_position": "sm:place-self-end-start sm:text-start",
         "text_color": "#ffffff",
@@ -210,7 +210,7 @@
         "s1": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/IMG_4302.jpg",
+            "image": "shopify://shop_images/WhatsApp_Image_2026-12-18_at_11.26.03_1.jpg",
             "media_width": 50,
             "media_position": "end",
             "text_position": "place-self-center-start text-start",
@@ -219,7 +219,7 @@
             "content": "<p>Découvrez nos pièces dans l’intimité de notre showroom. Matières, coupes, finitions : prenez le temps de choisir, nous vous conseillons personnellement.</p><p><strong>35 avenue de l’Europe, 78130 Les Mureaux</strong></p><p>Du lundi au vendredi : 8h – 12h et 13h – 17h<br/>Samedi et dimanche : 10h – 00h</p>",
             "link_text": "Préparer ma visite",
             "link_url": "https://www.google.com/maps/search/?api=1&query=35+avenue+de+l%27Europe+78130+Les+Mureaux",
-            "background": "#FFFFFF",
+            "background": "#F5F3EF",
             "text_color": "#111111",
             "button_background": "#111111",
             "button_text_color": "#FFFFFF"
@@ -241,7 +241,7 @@
         "u1": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/IMG_1876.jpg",
+            "image": "shopify://shop_images/WhatsApp_Image_2026-12-18_at_11.26.03_2.jpg",
             "stretch_image": true,
             "link_text": "Vêtements",
             "link_url": "/collections/vetements",
