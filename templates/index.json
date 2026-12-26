@@ -267,7 +267,7 @@
           "type": "item",
           "settings": {
             "stretch_image": true,
-            "link_text": "Tech & Accessoires",
+            "link_text": "Électronique",
             "link_url": "/collections/tech-accessoires",
             "background": "#111111",
             "text_color": "#FFFFFF",
@@ -325,7 +325,7 @@
         "products_per_row_mobile": "2",
         "products_per_row_desktop": 4,
         "subheading": "",
-        "title": "Tech & Accessoires",
+        "title": "Électronique",
         "content": "",
         "link_url": "/collections/tech-accessoires",
         "link_text": "Tout voir"
