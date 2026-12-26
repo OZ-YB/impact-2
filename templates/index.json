@@ -266,13 +266,14 @@
         "u3": {
           "type": "item",
           "settings": {
+            "image": "shopify://shop_images/univers-electronique.jpg",
             "stretch_image": true,
-            "link_text": "Électronique",
+            "link_text": "L'univers Électronique",
             "link_url": "/collections/tech-accessoires",
             "background": "#111111",
             "text_color": "#FFFFFF",
             "overlay_color": "#000000",
-            "overlay_opacity": 0
+            "overlay_opacity": 30
           }
         }
       },
