@@ -94,7 +94,10 @@
         "enable_video_looping": true,
         "enable_image_zoom": true,
         "max_image_zoom_level": 3
-      }
+      },
+      "custom_css": [
+        ".product-gallery__media img{aspect-ratio:3/4;width:100%;height:auto;object-fit:cover}"
+      ]
     },
     "reassurance": {
       "type": "text-with-icons",
