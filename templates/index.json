@@ -332,23 +332,10 @@
         "link_text": "Tout voir"
       },
       "disabled": true
-    },
-    "fetes": {
-      "type": "countdown-fetes",
-      "settings": {
-        "title": "Noël approche",
-        "text": "<p>Offrez une pièce ZidaShop. Le cadeau qui fait la différence.</p>",
-        "end_date": "2026-12-24T23:59:00+01:00",
-        "link_text": "Trouver un cadeau",
-        "link_url": "/collections/all",
-        "background": "#111111",
-        "text_color": "#F5F3EF"
-      }
     }
   },
   "order": [
     "univers",
-    "fetes",
     "hero",
     "nouveautes",
     "showroom",
