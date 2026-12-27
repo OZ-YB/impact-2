@@ -175,11 +175,28 @@
         "title": "Tu aimeras aussi",
         "content": ""
       }
+    },
+    "avis": {
+      "type": "apps",
+      "blocks": {
+        "judgeme": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "judgeme"
+      ],
+      "settings": {},
+      "custom_css": [
+        ".jdgm-write-rev-link{background:#111111!important;border-color:#111111!important;color:#ffffff!important}"
+      ]
     }
   },
   "order": [
     "main",
     "reassurance",
+    "avis",
     "related"
   ]
 }
